@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Game Kuis - Analisis Data</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+ <nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="analisis.html"><i class="fas fa-chart-line"></i> Analisis Data</a>
+    <a href="jenis-data.html"><i class="fas fa-database"></i> Jenis Data</a>
+    <a href="perkakas.html"><i class="fas fa-tools"></i> Perkakas</a>
+    <a href="visualisasi.html"><i class="fas fa-chart-pie"></i> Visualisasi</a>
+    <a href="latihan.html"><i class="fas fa-pencil-alt"></i> Latihan</a>
+    <a href="game.html"><i class="fas fa-gamepad"></i> Game</a>
+    <a href="penutup.html">Penutup</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>🎮 Game Kuis Analisis Data</h1>
+    <p>Uji pemahamanmu dengan menjawab pertanyaan berikut</p>
+  </section>
+
+  <!-- KUIS -->
+  <section class="card quiz-box">
+    <h2 id="question">Pertanyaan akan muncul di sini</h2>
+
+    <div class="options">
+      <button class="option" onclick="checkAnswer(0)">A</button>
+      <button class="option" onclick="checkAnswer(1)">B</button>
+      <button class="option" onclick="checkAnswer(2)">C</button>
+      <button class="option" onclick="checkAnswer(3)">D</button>
+    </div>
+
+    <p id="feedback"></p>
+    <p class="score">Skor: <span id="score">0</span></p>
+
+    <button class="btn-hero" onclick="nextQuestion()">Soal Berikutnya</button>
+    <button class="btn-reset" onclick="resetQuiz()">Ulangi Kuis</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
